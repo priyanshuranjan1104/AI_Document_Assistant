@@ -1,0 +1,31 @@
+# Core API
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-multipart==0.0.9
+
+# Document parsing
+PyMuPDF==1.24.10        # PDF text + layout extraction
+python-docx==1.1.2      # DOCX parsing
+pytesseract==0.3.13      # OCR fallback (requires tesseract-ocr binary installed on OS)
+Pillow==10.4.0           # image handling for OCR
+
+# Chunking / text processing
+nltk==3.9.1
+
+# Embeddings + reranking
+sentence-transformers==3.1.1   # local embedding + cross-encoder reranker models
+torch>=2.2                     # backend for sentence-transformers (CPU build is fine)
+
+# Vector store
+chromadb==0.5.5
+
+# Keyword / BM25 hybrid search
+rank-bm25==0.2.2
+
+# Local LLM serving (generation + verification pass)
+ollama==0.3.3            # python client for a locally running Ollama server
+
+# Utilities
+tqdm==4.66.5
+python-dotenv==1.0.1
